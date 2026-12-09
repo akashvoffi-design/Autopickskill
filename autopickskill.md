@@ -2,7 +2,7 @@
 
 <img src="./assets/autopickskill-banner.png" alt="autopickskill — Token-Aware Skill Router & Auto-Workflow Runner" width="100%" />
 
-# ⚡ `autopickskill` — Token-Aware Skill Router & Auto-Workflow Runner
+#  `autopickskill` — Token-Aware Skill Router & Auto-Workflow Runner
 
 **Automatically discover every uploaded skill, measure exact token costs, pick the best non-overlapping workflow within your context budget, read their `SKILL.md` files, and execute them on your project.**
 
